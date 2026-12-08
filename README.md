@@ -9,6 +9,7 @@
 ---
 
 <p align="center">
+  <b>Viresh Ranjanagi (veeresh520) · <a href="https://veeresh520.vercel.app/">Portfolio</a></b><br/>
   <b>CSE student at RYMEC, Ballari</b><br/>
   I build software for real problems: a college dashboard, a field-engineering workflow, and tools that run entirely in the browser.
 </p>
@@ -26,7 +27,7 @@
 
 ## Featured
 
-### [HALCYON](https://github.com/veereshr4446/HALCYON) &nbsp;
+### [HALCYON](https://github.com/veeresh520/HALCYON) &nbsp;
 ![Status](https://img.shields.io/badge/Frontend_prototype-00D4FF?style=flat-square&logoColor=black)
 ![Commits](https://img.shields.io/badge/162_commits-555?style=flat-square)
 [![Live](https://img.shields.io/badge/live_demo-000?style=flat-square&logo=vercel&logoColor=white)](https://halcyon-student-dashboard.vercel.app/)
@@ -49,7 +50,7 @@ Built as a working frontend prototype for demonstration. It is not connected to 
 <tr>
 <td valign="top" width="50%">
 
-### [Site Audit Form](https://github.com/veereshr4446/site-audit-form)
+### [Site Audit Form](https://github.com/veeresh520/site-audit-form)
 ![In use](https://img.shields.io/badge/In_active_use-3FB950?style=flat-square)
 ![Week 1](https://img.shields.io/badge/10_engineers_%C2%B7_70_submissions-555?style=flat-square)
 
@@ -69,7 +70,7 @@ Built independently, from requirements to deployment and support.
 </td>
 <td valign="top" width="50%">
 
-### [LUMINA](https://github.com/veereshr4446/LUMINA)
+### [LUMINA](https://github.com/veeresh520/LUMINA)
 ![MIT](https://img.shields.io/badge/license-MIT-97CA00?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -86,7 +87,7 @@ Glassmorphism UI, fully browser-based, free to use.
 <tr>
 <td valign="top" width="50%">
 
-### [CROPIX](https://github.com/veereshr4446/CROPIX)
+### [CROPIX](https://github.com/veeresh520/CROPIX)
 ![MIT](https://img.shields.io/badge/license-MIT-97CA00?style=flat-square)
 ![Client-side](https://img.shields.io/badge/100%25_client--side-00D4FF?style=flat-square&logoColor=black)
 
@@ -101,7 +102,7 @@ Images never leave the browser. No backend, no login, no data collection. Works 
 </td>
 <td valign="top" width="50%">
 
-### [Crop-Zenith](https://github.com/veereshr4446/Crop-Zenith)
+### [Crop-Zenith](https://github.com/veeresh520/Crop-Zenith)
 ![MIT](https://img.shields.io/badge/license-MIT-97CA00?style=flat-square)
 ![Crops](https://img.shields.io/badge/6_crops-3FB950?style=flat-square)
 
@@ -123,13 +124,13 @@ A weighted scoring algorithm drives the estimate, with interactive bar and radar
 
 | Project | What it is |
 |---|---|
-| [**TxtPDF**](https://github.com/veereshr4446/TxtPDF) | Create customizable question papers with marks and student details, preview them live, and save the final paper as a PDF through the browser's print system |
-| [**Veeresh-Portfolio**](https://github.com/veereshr4446/Veeresh-Portfolio) | Modern, responsive portfolio site built with HTML5, CSS3 and vanilla JavaScript, with interactive particle animation |
-| [**credential-verification-frontend**](https://github.com/veereshr4446/credential-verification-frontend) | Responsive front-end login interface for user authentication workflows |
-| [**ExpenseTracker**](https://github.com/veereshr4446/ExpenseTracker) | Expense tracking app in JavaScript |
-| [**Weather-Wise-Pro**](https://github.com/veereshr4446/Weather-Wise-Pro) | Weather app |
-| [**Ai-Chatbot**](https://github.com/veereshr4446/Ai-Chatbot) | AI chatbot interface |
-| [**Bulk-Renamer**](https://github.com/veereshr4446/Bulk-Renamer) | Bulk file renaming utility |
+| [**TxtPDF**](https://github.com/veeresh520/TxtPDF) | Create customizable question papers with marks and student details, preview them live, and save the final paper as a PDF through the browser's print system |
+| [**Veeresh-Portfolio**](https://github.com/veeresh520/Veeresh-Portfolio) | Modern, responsive portfolio site built with HTML5, CSS3 and vanilla JavaScript, with interactive particle animation |
+| [**credential-verification-frontend**](https://github.com/veeresh520/credential-verification-frontend) | Responsive front-end login interface for user authentication workflows |
+| [**ExpenseTracker**](https://github.com/veeresh520/ExpenseTracker) | Expense tracking app in JavaScript |
+| [**Weather-Wise-Pro**](https://github.com/veeresh520/Weather-Wise-Pro) | Weather app |
+| [**Ai-Chatbot**](https://github.com/veeresh520/Ai-Chatbot) | AI chatbot interface |
+| [**Bulk-Renamer**](https://github.com/veeresh520/Bulk-Renamer) | Bulk file renaming utility |
 
 </details>
 
@@ -166,8 +167,8 @@ A weighted scoring algorithm drives the estimate, with interactive bar and radar
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=veereshr4446&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veereshr4446&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=veeresh520&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresh520&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 </p>
 
 <p align="center"><i>I keep a lot of small experiments here. The projects above are the ones I stand behind.</i></p>
