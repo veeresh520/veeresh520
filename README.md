@@ -7,13 +7,6 @@
 </p>
 
 ---
-
-<p align="center">
-  <b>Viresh Ranjanagi (veeresh520) · <a href="https://veeresh520.vercel.app/">Portfolio</a> · <a href="https://elevennotes.vercel.app/">ElevenNotes (live)</a></b><br/>
-  <b>CSE student at RYMEC, Ballari · looking for internships</b><br/>
-  I build software that real people use: a college app, a field-engineering workflow, and tools that run in the browser.
-</p>
-
 <table>
   <tr>
     <td align="center" width="25%"><b>500+</b><br/><sub>devices opened <b>ElevenNotes</b>, my college app</sub></td>
