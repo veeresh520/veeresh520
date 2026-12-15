@@ -7,12 +7,33 @@
 </p>
 
 ---
+
+<p align="center">
+  <b>CSE student at RYMEC, Ballari · looking for internships</b><br/>
+  I build software that real people use. <a href="https://veeresh520.vercel.app/">Portfolio</a> · <a href="https://elevennotes.vercel.app/">ElevenNotes (live)</a>
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center"><b>Web apps and PWAs</b><br/><sub>Installable, offline-first apps in plain HTML, CSS and JavaScript, tested on real phones</sub></td>
+    <td width="50%" align="center"><b>Backend</b><br/><sub>Supabase (PostgreSQL), row-level security, database functions and Vercel serverless functions</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><b>Python tools</b><br/><sub>A command-line log analyzer with tests, and small utilities that save time</sub></td>
+    <td width="50%" align="center"><b>Real users</b><br/><sub>A college app, a field team's audit form and my family's shop website</sub></td>
+  </tr>
+</table>
+
+## Track record
+
 <table>
   <tr>
-    <td align="center" width="25%"><b>500+</b><br/><sub>devices opened <b>ElevenNotes</b>, my college app</sub></td>
-    <td align="center" width="25%"><b>70 audits</b><br/><sub>by 10 engineers in week 1 with my <b>Site Audit Form</b></sub></td>
-    <td align="center" width="25%"><b>600</b><br/><sub>coding questions in 12 sections (CodeLab)</sub></td>
-    <td align="center" width="25%"><b>25</b><br/><sub>simulations in the <b>RYMEC Physics Virtual Lab</b></sub></td>
+    <td align="center" width="16.6%"><h3>500+</h3><sub><b>Devices</b><br/>opened ElevenNotes</sub></td>
+    <td align="center" width="16.6%"><h3>70</h3><sub><b>Audits in week 1</b><br/>10 engineers, Site Audit Form</sub></td>
+    <td align="center" width="16.6%"><h3>600</h3><sub><b>Coding questions</b><br/>12 sections in CodeLab</sub></td>
+    <td align="center" width="16.6%"><h3>27</h3><sub><b>Timetables</b><br/>8 branches in ElevenNotes</sub></td>
+    <td align="center" width="16.6%"><h3>25</h3><sub><b>Simulations</b><br/>RYMEC Physics Virtual Lab</sub></td>
+    <td align="center" width="16.6%"><h3>3 months</h3><sub><b>Idea to launch</b><br/>ElevenNotes</sub></td>
   </tr>
 </table>
 
@@ -224,10 +245,27 @@ A site where students report campus problems, upvote them and track progress by 
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=veeresh520&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeresh520&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-</p>
+## Activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=veeresh520&theme=tokyonight" width="100%" alt="Profile summary" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=veeresh520&theme=tokyonight" width="33%" alt="Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=veeresh520&theme=tokyonight" width="32%" alt="Top languages by repo" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=veeresh520&theme=tokyonight" width="33%" alt="Top languages by commit" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=veeresh520&theme=tokyonight&utcOffset=5.5" width="48%" alt="Commits by hour of day" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/veeresh520/veeresh520/pacman-output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/veeresh520/veeresh520/pacman-output/pacman-contribution-graph.svg" />
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/veeresh520/veeresh520/pacman-output/pacman-contribution-graph.svg" width="100%" />
+</picture>
+
+</div>
 
 <p align="center"><i>I keep a lot of small experiments here. The projects above are the ones I stand behind.</i></p>
 
